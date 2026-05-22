@@ -1,0 +1,338 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5684900364977183597
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2994946867784739010}
+  - component: {fileID: 5650680735135644318}
+  m_Layer: 0
+  m_Name: INPUT
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2994946867784739010
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684900364977183597}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5650680735135644318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5684900364977183597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9682fc2ab434fd45ae40cd1cc279436, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  inputDeviceCurrentName: 
+  inputDeviceCurrentNickname: 
+  gamepadUsed: 0
+  gamePadIndex: 0
+  _preferences: {fileID: 0}
+  _gameState: {fileID: 0}
+  analogStickLeftInputAction:
+    m_Name: Analog Stick Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 7c15ff5f-657e-41d9-b61c-143f6242532a
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  analogStickLeft: {x: 0, y: 0}
+  analogStickLeftMagnitude: 0
+  analogStickLeftInputActive: 0
+  analogStickRightInputAction:
+    m_Name: Analog Stick Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 56ac9682-eb21-4366-9549-00faf9aeda1b
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  analogStickRight: {x: 0, y: 0}
+  analogStickRightMagnitude: 0
+  analogStickRightInputActive: 0
+  mouseMovementInputAction:
+    m_Name: Mouse Movement Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 97de77b9-0ccf-4b31-9301-a9098bf77f58
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  mouseMovement: {x: 0, y: 0}
+  mouseMovementMagnitude: 0
+  mouseMovementInputActive: 0
+  mouseScrollInputAction:
+    m_Name: Mouse Scroll Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 0cc9a23f-b150-4318-851a-836355ade2b9
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  mouseScrollActive: 0
+  mouseScrollValue: 0
+  mouseClickLeftInputAction:
+    m_Name: Mouse Click Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: e2fb1bc5-359a-4966-b3ca-24706426f925
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  mouseClickLeftInputPressed: 0
+  mouseClickLeftInputHeld: 0
+  mouseClickLeftInputReleased: 0
+  mouseClickRightInputAction:
+    m_Name: Mouse Click Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 20e9483e-ff28-47fb-bd98-081f70534186
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  mouseClickRightInputPressed: 0
+  mouseClickRightInputHeld: 0
+  mouseClickRightInputReleased: 0
+  mouseClickMiddleInputAction:
+    m_Name: Mouse Click Middle Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: f3838536-18cc-4aa1-bbc9-d8a0c8c54d8b
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  mouseClickMiddleInputPressed: 0
+  mouseClickMiddleInputHeld: 0
+  mouseClickMiddleInputReleased: 0
+  debugInputAction:
+    m_Name: Debug Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 28ecf4f5-cb0c-44e7-b491-0e372af85098
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  debugInputPressed: 0
+  debugInputHeld: 0
+  debugInputReleased: 0
+  pauseInputAction:
+    m_Name: Pause Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 051dfa98-9b82-4294-9b3b-aff95cec8604
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  pauseInputPressed: 0
+  pauseInputHeld: 0
+  pauseInputReleased: 0
+  faceButtonSouthInputAction:
+    m_Name: Face Button South Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: e2e80bad-f76a-47a7-a290-e7f7a07e022d
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  faceButtonSouthInputPressed: 0
+  faceButtonSouthInputHeld: 0
+  faceButtonSouthInputReleased: 0
+  faceButtonNorthInputAction:
+    m_Name: Face Button North Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 1a63160f-f7f6-46cd-8307-4359b7b3e7f3
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  faceButtonNorthInputPressed: 0
+  faceButtonNorthInputHeld: 0
+  faceButtonNorthInputReleased: 0
+  faceButtonWestInputAction:
+    m_Name: Face Button West Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: fd771513-5b92-49ba-a9b7-5c23e7caabb2
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  faceButtonWestInputPressed: 0
+  faceButtonWestInputHeld: 0
+  faceButtonWestInputReleased: 0
+  faceButtonEastInputAction:
+    m_Name: Face Button East Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 555029cd-cac8-4041-94a5-bfd196b562cf
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  faceButtonEastInputPressed: 0
+  faceButtonEastInputHeld: 0
+  faceButtonEastInputReleased: 0
+  shoulderButtonLeftInputAction:
+    m_Name: Shoulder Button Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 68ad4d68-abc6-458f-a312-3049bac896fd
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  shoulderButtonLeftInputPressed: 0
+  shoulderButtonLeftInputHeld: 0
+  shoulderButtonLeftInputReleased: 0
+  shoulderButtonRightInputAction:
+    m_Name: Shoulder Button Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 9cb74b31-f0d3-4658-99d6-d88a87b75229
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  shoulderButtonRightInputPressed: 0
+  shoulderButtonRightInputHeld: 0
+  shoulderButtonRightInputReleased: 0
+  triggerLeftInputAction:
+    m_Name: Trigger Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: cedfa049-d9f0-4d0b-bdbb-1d82a51d3df1
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  triggerLeftInputPressed: 0
+  triggerLeftInputHeld: 0
+  triggerLeftInputReleased: 0
+  triggerRightInputAction:
+    m_Name: Trigger Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 32959ab8-5a90-45f2-9345-2acf89c367b6
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  triggerRightInputPressed: 0
+  triggerRightInputHeld: 0
+  triggerRightInputReleased: 0
+  analogStickButtonLeftInputAction:
+    m_Name: Analog Stick Button Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 73a75792-5155-460b-9d0e-876615a1b4a5
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  analogStickButtonLeftInputPressed: 0
+  analogStickButtonLeftInputHeld: 0
+  analogStickButtonLeftInputReleased: 0
+  analogStickButtonRightInputAction:
+    m_Name: Analog Stick Button Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 547a0789-4972-45cb-a210-d7cec818c797
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  analogStickButtonRightInputPressed: 0
+  analogStickButtonRightInputHeld: 0
+  analogStickButtonRightInputReleased: 0
+  dPadDownInputAction:
+    m_Name: D Pad Down Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 6e7bfc25-f66e-4b9c-876c-9cc38c2b52fd
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  dPadDownInputPressed: 0
+  dPadDownInputHeld: 0
+  dPadDownInputReleased: 0
+  dPadUpInputAction:
+    m_Name: D Pad Up Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 276b7619-d249-4155-ba7e-72a9ea9f67ad
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  dPadUpInputPressed: 0
+  dPadUpInputHeld: 0
+  dPadUpInputReleased: 0
+  dPadLeftInputAction:
+    m_Name: D Pad Left Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 6d525732-be1f-47e0-b60a-d527ac978913
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  dPadLeftInputPressed: 0
+  dPadLeftInputHeld: 0
+  dPadLeftInputReleased: 0
+  dPadRightInputAction:
+    m_Name: D Pad Right Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: b10197a4-a4c8-442b-9eb8-cb7423a1b7ec
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  dPadRightInputPressed: 0
+  dPadRightInputHeld: 0
+  dPadRightInputReleased: 0
+  WASDInputAction:
+    m_Name: WASD Input
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 53e9ac34-3028-4c51-ab3b-d5c43a1b4b56
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  WASDInputVector: {x: 0, y: 0}
+  WASDInputActive: 0

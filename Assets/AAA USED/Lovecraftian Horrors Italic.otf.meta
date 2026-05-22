@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 5a4511afee4755243ab79892fd658eb2
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Lovecraftian Horrors
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 96c7a91c01fd1694d858d38794d8e432, type: 3}
+  - {fileID: 12800000, guid: f44b514765b10e64d9b2b4fd2972aad5, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

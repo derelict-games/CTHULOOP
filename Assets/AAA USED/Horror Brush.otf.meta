@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: cffd1771bbdb07e4ea8fee3264c310ae
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Horror Brush
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 27a60001f160fac4aa690260e6d8d745, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
